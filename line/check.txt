@@ -1,0 +1,5 @@
+Uniform energy identity and endpoint inequality: 3 sites, 64 states
+Binomial initial energy: 3 sites, k = 1 to 3
+Uniform energy identity and endpoint inequality: 5 sites, 1024 states
+Binomial initial energy: 5 sites, k = 1 to 3
+Scalar minimization and Poisson tilt: 39 cases

@@ -1,10 +1,14 @@
-# How the rate of local fixation can vanish near criticality
+# Late activity in activated random walk on the line and in the plane
 
 A partial result for [Physics Commons PC-11500](https://openrsi.foundation/openrsi-physics/#commons/p/PC-11500) and [Dickman, Rolla and Sidoravicius, Problem 5](https://users.ime.usp.br/~leorolla/papers/arwchalenges-JSP-138-126.pdf#page=14).
 
-**On the line, the upper logarithmic rate on the square-root time scale vanishes at least as fast as the density gap to the power $3/2$. In the plane the corresponding rate on the exponential time scale vanishes at least linearly.** The estimates apply both to late activity and to activity at a prescribed observation time.
+**In the plane, the probability of late activity has zero exponential rate at every positive density.** This rules out purely exponential decay even at arbitrarily low density. [The planar proof](plane/README.md) confines the particles with a logarithmic profile. An energy identity at critical density controls the activity at the peak of that profile.
 
-## Result
+**On the line**, for fixed subcritical Poisson density, the negative logarithm of the probability lies between $ct^{1/3}$ and $C\sqrt t$ at large times. [The line proof](line/README.md) also bounds the constants at low density and relates the upper rate to activity in critical stationary laws. Near criticality the upper rate on the square-root scale vanishes at least as fast as the density gap to the power $3/2$ by the independent weighted argument below.
+
+Both results hold for late activity and for activity at a prescribed observation time.
+
+## Setting and weighted bounds near the threshold
 
 Start symmetric nearest-neighbour activated random walk on $\mathbb Z^d$ from independent Poisson counts of mean $\zeta$, all active. Each active particle jumps at rate one and sleeps at rate $\lambda>0$ when alone. Arrivals wake sleepers. Let $T_0$ be the last time the origin is active, with value zero if it is never active.
 
@@ -17,7 +21,7 @@ r_d(\zeta)=\limsup_{t\to\infty}
 \frac{-\log\Pr_\zeta(T_0>t)}{t^{d/2}} .
 $$
 
-At every fixed sleep rate,
+At every fixed sleep rate, the weighted argument gives
 
 $$
 \limsup_{\zeta\uparrow\rho}
@@ -30,11 +34,11 @@ $$
 
 The parameters $\rho,q$ in each inequality belong to its own dimension. Both upper bounds also hold with $T_0>t$ replaced by the smaller event of an active particle at the origin at time $t$.
 
-These are lower bounds on tail probabilities. The rates above could be zero even at a fixed subcritical density. The precise tail exponent and any matching lower bound on the rates remain open here. We give no estimate for dimensions three and higher.
+These are lower bounds on tail probabilities. The [planar supplement](plane/README.md) strengthens the second inequality to $r_2(\zeta)=0$ throughout the subcritical interval. Whether $r_1(\zeta)>0$ at any fixed subcritical density is open here, as are the precise decay scales. We give no estimate for dimensions three and higher.
 
-There is also a conditional improvement. If at the critical density there is no stationary translation-invariant law of deterministic spatial density with positive mean activity and finite second moment, the displayed upper limit in that dimension is zero. See [the critical implication](critical.md#4-a-link-with-the-critical-stationary-state-question).
+Within the weighted argument there is also a conditional improvement. If at the critical density there is no stationary translation-invariant law of deterministic spatial density with positive mean activity and finite second moment, the displayed upper limit in that dimension is zero. See [the critical implication](critical.md#4-a-link-with-the-critical-stationary-state-question).
 
-## Argument
+## Weighted argument
 
 A modest increase in the initial particle density over a large region can keep its weighted mass above the critical level until the observation time. For a fixed density gap the region has diameter of order $\sqrt{t/\Delta}$. A killed-cube estimate excludes a stable endpoint retaining that much mass, even after allowing for the particles that entered across the boundary. The cost of the initial density increase is measured by Poisson relative entropy.
 
@@ -48,5 +52,7 @@ This question has expert review. The [finite diagnostics](verify.py) use the Pyt
 ~~~sh
 python3 -IB -W error verify.py
 ~~~
+
+Repeat the command in both [line](line/README.md) and [plane](plane/README.md) for the corresponding supplementary checks.
 
 See [recorded output](check.txt) and [research and verification notes](log.md). Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. See [licensing](LICENSE.md).

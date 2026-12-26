@@ -131,7 +131,7 @@ $$
 R_1(\zeta)=o(\Delta^{3/2})\qquad\text{and}\qquad
 R_2(\zeta)=o(\Delta)
 $$
-in the respective dimensions. This is a conditional statement. We do not assume the answer to the critical existence question.
+in the respective dimensions. This is a conditional statement. We do not assume the answer to the critical existence question. The subsequent [planar proof](plane/README.md) gives $r_2(\zeta)=0$ unconditionally. The [line supplement](line/README.md) strengthens the conditional conclusion to all fixed subcritical densities.
 
 To prove this choose $M_i\downarrow\rho$ with $A(M_i)\to A_+$. For each $i$ take a stationary time-average limit at $M_i$ along times realizing $A(M_i)$. By [the stationary-limit argument](https://github.com/JD-AI-Research-Labs/physics-commons-pc11498/blob/23f84e740a79d31e64fcc07f3b5de2bbeed4ffc3/invariant.md), its active mean is $A(M_i)$ and the active second moment is at most $(1+M_i)A(M_i)$. The corresponding total second moments are uniformly bounded since at most one sleeper is present. Pass to a local weak subsequential limit. The local continuity argument in that reference gives stationarity, uniform integrability transfers both first moments and truncation gives
 $$

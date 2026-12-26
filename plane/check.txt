@@ -1,0 +1,6 @@
+Side 2 projection and trace exact, generator checks: 4
+Side 3 projection and trace exact, generator checks: 9
+Side 4 projection and trace exact, generator checks: 16
+b = 2 energies: 0.978230 0.999178 0.999991 limit: 1.000000
+b = 4 energies: 0.471861 0.498541 0.499983 limit: 0.500000
+b = 6 energies: 0.355396 0.328043 0.333309 limit: 0.333333
