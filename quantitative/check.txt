@@ -1,0 +1,2 @@
+Sine kernel agrees with Poissonized walk for sides 2 to 14
+Exact cumulative flow checked after 750 individual transitions

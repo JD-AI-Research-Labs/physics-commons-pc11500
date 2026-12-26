@@ -35,3 +35,7 @@ We rechecked the source question, the cube and moment inputs including attributi
 ## Combined review, 26 December 2026
 
 See the [line review](line/log.md) and [planar review](plane/log.md) for the two additions. We reviewed the combined argument against Problem 5 and the current catalogue. We checked the distinction between the last-activity tail and the time-slice probability, the entropy direction in each argument, the critical-density input and the order of limits. The unconditional planar result supersedes the earlier linear bound. Neither supplement determines the exact time exponent. Running all three verification commands under Python 3.11 reproduced the three output files exactly. No unresolved issue was found in the stated results.
+
+## Quantitative extension, 26 December 2026
+
+The [additional review](quantitative/log.md) gives the checks for the explicit planar lower bound. We compared the band in (36) with Titov’s first displayed theorem at dimension two and exponent parameter one half, checked all mass, flow and path estimates from the square comparison through the entropy calculation and reviewed their use of the earlier planar and line results. The four recorded outputs were reproduced exactly on Python 3.11. The qualitative zero rate does not depend on the added concentration input. The stronger single-logarithm version in the extension requires a further hypothesis. No open defect was found in the combined argument.

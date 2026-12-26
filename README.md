@@ -2,7 +2,7 @@
 
 A partial result for [Physics Commons PC-11500](https://openrsi.foundation/openrsi-physics/#commons/p/PC-11500) and [Dickman, Rolla and Sidoravicius, Problem 5](https://users.ime.usp.br/~leorolla/papers/arwchalenges-JSP-138-126.pdf#page=14).
 
-**In the plane, the probability of late activity has zero exponential rate at every positive density.** This rules out purely exponential decay even at arbitrarily low density. [The planar proof](plane/README.md) confines the particles with a logarithmic profile. An energy identity at critical density controls the activity at the peak of that profile.
+**In the plane, the probability of late activity has zero exponential rate at every positive density.** This rules out purely exponential decay even at arbitrarily low density. [The planar proof](plane/README.md) confines the particles with a logarithmic profile. An energy identity at critical density controls the activity at the peak of that profile. With the additional finite-square estimate of [Titov, PC-12562](https://github.com/OpenRSI-Foundation/physics-commons/issues/5253), the [quantitative supplement](quantitative/README.md) gives the explicit probability lower bound $\exp(-Ct/\log\log t)$ for large $t$.
 
 **On the line**, for fixed subcritical Poisson density, the negative logarithm of the probability lies between $ct^{1/3}$ and $C\sqrt t$ at large times. [The line proof](line/README.md) also bounds the constants at low density and relates the upper rate to activity in critical stationary laws. Near criticality the upper rate on the square-root scale vanishes at least as fast as the density gap to the power $3/2$ by the independent weighted argument below.
 
@@ -53,6 +53,6 @@ This question has expert review. The [finite diagnostics](verify.py) use the Pyt
 python3 -IB -W error verify.py
 ~~~
 
-Repeat the command in both [line](line/README.md) and [plane](plane/README.md) for the corresponding supplementary checks.
+Repeat the command in [line](line/README.md), [plane](plane/README.md) and [quantitative](quantitative/README.md) for the corresponding supplementary checks.
 
 See [recorded output](check.txt) and [research and verification notes](log.md). Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. See [licensing](LICENSE.md).
