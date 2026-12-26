@@ -1,0 +1,52 @@
+# How the rate of local fixation can vanish near criticality
+
+A partial result for [Physics Commons PC-11500](https://openrsi.foundation/openrsi-physics/#commons/p/PC-11500) and [Dickman, Rolla and Sidoravicius, Problem 5](https://users.ime.usp.br/~leorolla/papers/arwchalenges-JSP-138-126.pdf#page=14).
+
+**On the line, the upper logarithmic rate on the square-root time scale vanishes at least as fast as the density gap to the power $3/2$. In the plane the corresponding rate on the exponential time scale vanishes at least linearly.** The estimates apply both to late activity and to activity at a prescribed observation time.
+
+## Result
+
+Start symmetric nearest-neighbour activated random walk on $\mathbb Z^d$ from independent Poisson counts of mean $\zeta$, all active. Each active particle jumps at rate one and sleeps at rate $\lambda>0$ when alone. Arrivals wake sleepers. Let $T_0$ be the last time the origin is active, with value zero if it is never active.
+
+Put $K_\lambda=\max_{j\in\mathbb Z,\,j\ge2} j(1-\lambda(j-2))$, which equals two for $\lambda\ge1/3$. For $d=1,2$ let $\rho=\zeta_c(d,\lambda)$ be the fixation threshold and take $0<\zeta<\rho$. Write
+
+$$
+\Delta=\rho-\zeta,\qquad
+q=\frac{K_\lambda}{K_\lambda+\lambda(1-\rho)},\qquad
+r_d(\zeta)=\limsup_{t\to\infty}
+\frac{-\log\Pr_\zeta(T_0>t)}{t^{d/2}} .
+$$
+
+At every fixed sleep rate,
+
+$$
+\limsup_{\zeta\uparrow\rho}
+\frac{r_1(\zeta)}{\Delta^{3/2}}
+\le\frac{4\sqrt q}{\sqrt{3\rho}},
+\qquad
+\limsup_{\zeta\uparrow\rho}
+\frac{r_2(\zeta)}{\Delta}\le\pi q .
+$$
+
+The parameters $\rho,q$ in each inequality belong to its own dimension. Both upper bounds also hold with $T_0>t$ replaced by the smaller event of an active particle at the origin at time $t$.
+
+These are lower bounds on tail probabilities. The rates above could be zero even at a fixed subcritical density. The precise tail exponent and any matching lower bound on the rates remain open here. We give no estimate for dimensions three and higher.
+
+There is also a conditional improvement. If at the critical density there is no stationary translation-invariant law of deterministic spatial density with positive mean activity and finite second moment, the displayed upper limit in that dimension is zero. See [the critical implication](critical.md#4-a-link-with-the-critical-stationary-state-question).
+
+## Argument
+
+A modest increase in the initial particle density over a large region can keep its weighted mass above the critical level until the observation time. For a fixed density gap the region has diameter of order $\sqrt{t/\Delta}$. A killed-cube estimate excludes a stable endpoint retaining that much mass, even after allowing for the particles that entered across the boundary. The cost of the initial density increase is measured by Poisson relative entropy.
+
+* [Weighted estimate](weighted.md) gives a profile-dependent bound at every subcritical density. It uses [PC-11498](https://github.com/JD-AI-Research-Labs/physics-commons-pc11498/tree/23f84e740a79d31e64fcc07f3b5de2bbeed4ffc3) for the killed-cube estimate, moment control and a coupling of cumulative departures.
+* [Near-critical constants](critical.md) chooses a tent on the line and a regularized logarithm in the plane. It also proves optimality of the geometric factors within the specified class of weighted estimates.
+
+## Reproduction and credit
+
+This question has expert review. The [finite diagnostics](verify.py) use the Python 3 standard library.
+
+~~~sh
+python3 -IB -W error verify.py
+~~~
+
+See [recorded output](check.txt) and [research and verification notes](log.md). Jacob Damböck initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating agents performed the research, derivation, writing and checks. See [licensing](LICENSE.md).
